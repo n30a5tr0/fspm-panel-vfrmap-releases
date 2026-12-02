@@ -4,16 +4,16 @@ A free VFR map for Microsoft Flight Simulator 2020 and 2024.
 
 ## Download
 
-**[⬇ fspm-panel-vfrmap_modif_osm_1.12.2.zip](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases/download/v1.12.2/fspm-panel-vfrmap_modif_osm_1.12.2.zip)** — version 1.12.2, 70 MB
+**[⬇ fspm-panel-vfrmap_modif_osm_1.12.3.zip](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases/download/v1.12.3/fspm-panel-vfrmap_modif_osm_1.12.3.zip)** — version 1.12.3, 70 MB
 
 The same package is available on the project page [a5tr0.sk/fspm-osm](https://a5tr0.sk/fspm-osm/) and on [flightsim.to](https://flightsim.to/file/3181/fspm-vfr-map). Every version is listed under [Releases](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases).
 
 | File | SHA-256 | VirusTotal |
 |---|---|---|
-| `fspm-panel-vfrmap_modif_osm_1.12.2.zip` | `5a4918e2fd2e0b9558a017e1674706813e5596a5b367901b6db0202b50d71eba` | [0 of 65 engines](https://www.virustotal.com/gui/file/5a4918e2fd2e0b9558a017e1674706813e5596a5b367901b6db0202b50d71eba) |
-| `fspm-osm-connector.exe` (inside the zip) | `95ee9e8639e1612a45cb85f74b34fa633f57d5db5ecef21fa2aa8603506dc3db` | [0 of 67 engines](https://www.virustotal.com/gui/file/95ee9e8639e1612a45cb85f74b34fa633f57d5db5ecef21fa2aa8603506dc3db) |
+| `fspm-panel-vfrmap_modif_osm_1.12.3.zip` | `2d2dc551668e8a815813be33bfb7ef39fcf2ca83502793a6973c06fcbdde8f99` | [0 of 61 engines](https://www.virustotal.com/gui/file/2d2dc551668e8a815813be33bfb7ef39fcf2ca83502793a6973c06fcbdde8f99) |
+| `fspm-osm-connector.exe` (inside the zip) | `0eeff665680620524035d870cf3bac51470206f53d32c58f09d72635c6fe0b17` | [0 of 63 engines](https://www.virustotal.com/gui/file/0eeff665680620524035d870cf3bac51470206f53d32c58f09d72635c6fe0b17) |
 
-The sandbox findings inside the reports are explained in the Download section of the [project page](https://a5tr0.sk/fspm-osm/#virustotal).
+The reports are explained in the Download section of the [project page](https://a5tr0.sk/fspm-osm/#virustotal).
 
 **Jump to:** [Description](#description) · [Installation](#installation) · [Changelog](#changelog)
 
@@ -49,14 +49,19 @@ Day / night with twilight and the solar eclipse shadow · distance, cross-fix an
 
 ## Installation
 
-1. Close MSFS 2020 / 2024 if it is running.
+**Updating from 1.12.x (simplest):** close MSFS and the Connector (tray icon > Exit), extract the zip over your old `Community\fspm-panel-vfrmap` folder and replace all files. Your settings, favourites, keys and offline maps stay - nothing to import. Have both simulators? Only into the MSFS 2024 Community folder - the Connector copies it to MSFS 2020 by itself.
+
+**Clean installation:** in your old Connector click **Backup > Export settings** first (favourites, settings, API keys, callsign and team in one file), then:
+
+1. Close MSFS 2020 / 2024 and the Connector if they are running.
 2. Delete the previous version: the `Community\fspm-panel-vfrmap` folder. Have both MSFS 2020 and 2024? Delete it from both.
 3. Extract the zip into your `Community` folder ([where is it in MSFS 2024](https://a5tr0.sk/fspm-osm/howto2024/)). Have both simulators? Put it only into the MSFS 2024 Community folder - the Connector copies it to MSFS 2020 by itself.
 4. Run `Community\fspm-panel-vfrmap\fspm-osm-connector.exe`.
 5. Accept the recommended setup. Had an FSPM Multiplayer callsign before? Do not type a new one: leave the callsign field empty, click **Reg** and choose **Restore by ID** (on another PC: **Restore by code** with your callsign code).
-6. Start MSFS.
+6. Coming from a backup: in the Connector click **Backup > Import settings**.
+7. Start MSFS.
 
-Upgrading from 1.12.1? Your settings stay as they are. From 1.11 or older: once the map is running, do a **Factory Reset** (the control panel, at the very bottom) - it clears the settings stored by the old version.
+Upgrading from 1.11 or older: once the map is running, do a **Factory Reset** (the control panel, at the very bottom) - it clears the settings stored by the old version.
 
 Requirements: MSFS 2020 v1.38.2+ or MSFS 2024 v1.4.10+, Windows x64. Free keys (MapTiler, CARTO, OpenAIP, OpenWeatherMap) and a SimBrief username are optional. The Connector is not code-signed, so Windows SmartScreen may ask once: "More info", then "Run anyway".
 
@@ -76,37 +81,24 @@ Found a bug, or have an idea for an improvement or a new feature? Post it on [fl
 
 ## Changelog
 
-**1.12.2** — released 2026-11-26 - fixes and improvements. Older versions: [Releases](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases).
+**1.12.3** — released 2026-12-02 - the EFB flight plan as the planner draws it, faster plan updates, fixes. Older versions: [Releases](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases).
+
+### Flight plan
+
+- MSFS 2024: the flight plan exactly as the EFB flight planner draws it - VFR traffic patterns (initial climb, downwind, base, final, teardrop), SID, STAR and approach legs - no more straight line from the runway to the first waypoint.
+- A route changed in the EFB flight planner shows in the in-game panel within about 5 seconds - no need to open the VFR Map app in the EFB.
+- MSFS 2020: the flight plan's waypoints get their icons (airport, top of climb / descent, user points), airports in the route are named by their ICAO code.
+
+### Find & favourites
+
+- Find airport: "Nearby" from the point you clicked or from your aircraft (a switch beside it); from the menu it measures from your aircraft.
+- A place picked in Find place keeps its name when you save it as a favourite from the teleport window.
 
 ### Fixes
 
-- Fenix A320 (MSFS 2024): its EFB no longer stays on LOADING / UNABLE TO CONNECT while the Connector runs.
-- Open FlightMaps: the offline maps download again - three AIRAC cycles to choose from.
-
-### Remote access
-
-- A phone, tablet or second PC on a Public network or the internet stays signed in - no new sign-in every time.
-- An optional certificate so the browser on that device trusts the Connector.
-
-### Performance
-
-- Faster loading of offline and online map tiles, also when you zoom quickly.
-- VR (MSFS 2024 EFB): only the EFB you see draws the map.
-
-### Autopilot & teleport
-
-- The aircraft's autopilot turns as it should after a teleport (its heading gyro is set to the compass).
-- FSPM autopilot for aircraft without their own autopilot: finer tuning of turns and altitude.
-- Teleport "Over the airport" - the first item of an airport's spot list.
-- Softer set-down on stand and runway teleports - each aircraft's height on its gear is remembered.
-
-### Map & UI
-
-- Max zoom 18 on every map (no more blank tiles).
-- Favourites: "Over the airport" with its altitude, speed and heading, and approach points with the approach shown.
-- Offline GPU maps in both the EFB and the panel: asked before switching, with Cancel.
-- Connector backup: also the learned gear heights and a few remembered answers.
-- Small UI fixes, also for phones and small screens.
+- "Don't show again" for OpenStreetMap (de) now really holds.
+- A soft-close/open key without a modifier (e.g. M) no longer hides the panel while you type into a field.
+- API keys and the SimBrief username entered while the Connector was off now reach it - the EFB and the browser see them.
 - New validated aircraft for fuel and NAV1 - thank you for sharing them!
 
 ---
@@ -114,6 +106,6 @@ Found a bug, or have an idea for an improvement or a new feature? Post it on [fl
 Thank you kindly for supporting the development and future updates of this addon 💜☕
 [https://buymeacoffee.com/a5tr0.sk](https://buymeacoffee.com/a5tr0.sk)
 
-**Download:** [fspm-panel-vfrmap_modif_osm_1.12.2.zip](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases/download/v1.12.2/fspm-panel-vfrmap_modif_osm_1.12.2.zip) · [a5tr0.sk/fspm-osm](https://a5tr0.sk/fspm-osm/)
+**Download:** [fspm-panel-vfrmap_modif_osm_1.12.3.zip](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases/download/v1.12.3/fspm-panel-vfrmap_modif_osm_1.12.3.zip) · [a5tr0.sk/fspm-osm](https://a5tr0.sk/fspm-osm/)
 
 [Back to top](#fspmosm-vfr-map)
