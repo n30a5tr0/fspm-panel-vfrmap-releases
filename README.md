@@ -6,7 +6,7 @@ A free VFR map for Microsoft Flight Simulator 2020 and 2024.
 
 **[⬇ fspm-panel-vfrmap_modif_osm_1.12.4.zip](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases/download/v1.12.4/fspm-panel-vfrmap_modif_osm_1.12.4.zip)** — version 1.12.4, 70 MB
 
-The same package is available on the project page [a5tr0.sk/fspm-osm](https://a5tr0.sk/fspm-osm/) and on [flightsim.to](https://flightsim.to/file/3181/fspm-vfr-map). Every version is listed under [Releases](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases).
+The same package is available on the project page [a5tr0.sk/fspm-osm](https://a5tr0.sk/fspm-osm/) and on [flightsim.to](https://flightsim.to/file/3181/fspm-vfr-map). Only the current version is offered; older [Releases](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases) keep just their changelog.
 
 | File | SHA-256 | VirusTotal |
 |---|---|---|
@@ -82,7 +82,7 @@ Found a bug, or have an idea for an improvement or a new feature? Post it on [fl
 
 ## Changelog
 
-**1.12.4** — released 2026-12-06 - drawings and labels, Sync of the map tools, the map over the date line, fixes. Older versions: [Releases](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases).
+**1.12.4** — released 2026-12-06 - drawings and labels, Sync of the map tools, the map over the date line, fixes. Changelogs of older versions: [Releases](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases).
 
 ### Drawings and labels (new)
 
