@@ -4,14 +4,14 @@ A free VFR map for Microsoft Flight Simulator 2020 and 2024.
 
 ## Download
 
-**[⬇ fspm-panel-vfrmap_modif_osm_1.12.3.zip](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases/download/v1.12.3/fspm-panel-vfrmap_modif_osm_1.12.3.zip)** — version 1.12.3, 70 MB
+**[⬇ fspm-panel-vfrmap_modif_osm_1.12.4.zip](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases/download/v1.12.4/fspm-panel-vfrmap_modif_osm_1.12.4.zip)** — version 1.12.4, 70 MB
 
 The same package is available on the project page [a5tr0.sk/fspm-osm](https://a5tr0.sk/fspm-osm/) and on [flightsim.to](https://flightsim.to/file/3181/fspm-vfr-map). Every version is listed under [Releases](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases).
 
 | File | SHA-256 | VirusTotal |
 |---|---|---|
-| `fspm-panel-vfrmap_modif_osm_1.12.3.zip` | `2d2dc551668e8a815813be33bfb7ef39fcf2ca83502793a6973c06fcbdde8f99` | [0 of 61 engines](https://www.virustotal.com/gui/file/2d2dc551668e8a815813be33bfb7ef39fcf2ca83502793a6973c06fcbdde8f99) |
-| `fspm-osm-connector.exe` (inside the zip) | `0eeff665680620524035d870cf3bac51470206f53d32c58f09d72635c6fe0b17` | [0 of 63 engines](https://www.virustotal.com/gui/file/0eeff665680620524035d870cf3bac51470206f53d32c58f09d72635c6fe0b17) |
+| `fspm-panel-vfrmap_modif_osm_1.12.4.zip` | `362431831e0956357efdeed253e8b38d00702178286420b8ea4819b585ac3d82` | [0 of 65 engines](https://www.virustotal.com/gui/file/362431831e0956357efdeed253e8b38d00702178286420b8ea4819b585ac3d82) |
+| `fspm-osm-connector.exe` (inside the zip) | `fc3ea5346de59f95605be67d8bb49ec99f37ac6d315c64851b7fb11a6b97a519` | [0 of 66 engines](https://www.virustotal.com/gui/file/fc3ea5346de59f95605be67d8bb49ec99f37ac6d315c64851b7fb11a6b97a519) |
 
 The reports are explained in the Download section of the [project page](https://a5tr0.sk/fspm-osm/#virustotal).
 
@@ -36,6 +36,7 @@ One map in three places: the toolbar panel of MSFS 2020 and 2024, the **EFB tabl
 - **Teleport** — anywhere on the map with your altitude, speed and heading; from the air straight to a gate, stand or runway start, or from the ground up into the air; at random, to coordinates, or onto a 10 nm final.
 - **Flight plans** — your SimBrief plan with times and fuel (teleport to any waypoint with the plan's fuel and clock, no MobiFlight), the MSFS 2024 EFB route with SID, airways, STAR and approach, or the MSFS 2020 flight plan.
 - **Favourites & search** — find any airport or place by name, save points, airports and gates, share them with your team.
+- **Map tools** — distance and bearings, Cross-Fix, an AP route, and drawings and labels of your own (lines, circles, rectangles, text); **Sync** sends a tool to your other open maps.
 - **Flight trail** — recorded all the time, coloured by altitude, click it to fly that part again; **KML export** to Google Earth.
 - **Traffic** — MSFS AI, VATSIM (pilots with routes, controllers, ATIS) and FSPM Multiplayer for your friends.
 - **Approach guide** — a 3° glide path with altitude gates and a live deviation panel; the runway's ILS tuned into NAV1 with one click.
@@ -43,7 +44,7 @@ One map in three places: the toolbar panel of MSFS 2020 and 2024, the **EFB tabl
 
 ### And more
 
-Day / night with twilight and the solar eclipse shadow · distance, cross-fix and AP route tools · true and magnetic headings · flight data HUD and clock · autopilot (in development) · help tooltips on every button · interface zoom up to 300 %, on-screen keyboards, made for VR · settings, keys and trail shared between the panel, EFB and browser, with backup · the map from anywhere over HTTPS.
+Day / night with twilight and the solar eclipse shadow · "From flight plan" for the distance and AP route tools · true and magnetic headings · flight data HUD and clock · autopilot (in development) · help tooltips on every button · interface zoom up to 300 %, on-screen keyboards, made for VR · settings, keys and trail shared between the panel, EFB and browser, with backup · the map from anywhere over HTTPS.
 
 ---
 
@@ -81,31 +82,37 @@ Found a bug, or have an idea for an improvement or a new feature? Post it on [fl
 
 ## Changelog
 
-**1.12.3** — released 2026-12-02 - the EFB flight plan as the planner draws it, faster plan updates, fixes. Older versions: [Releases](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases).
+**1.12.4** — released 2026-12-06 - drawings and labels, Sync of the map tools, the map over the date line, fixes. Older versions: [Releases](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases).
 
-### Flight plan
+### Drawings and labels (new)
 
-- MSFS 2024: the flight plan exactly as the EFB flight planner draws it - VFR traffic patterns (initial climb, downwind, base, final, teardrop), SID, STAR and approach legs - no more straight line from the runway to the first waypoint.
-- A route changed in the EFB flight planner shows in the in-game panel within about 5 seconds - no need to open the VFR Map app in the EFB.
-- MSFS 2020: the flight plan's waypoints get their icons (airport, top of climb / descent, user points), airports in the route are named by their ICAO code.
+- Your own lines, circles, ellipses, rectangles and labels on the map - 30 colours, 6 widths, solid / dashed / dotted, fill none / 20% / 60%.
+- Labels in Sans or Mono, bold, with a halo, up to 5 lines; a fixed size or one that grows and shrinks with the map.
+- Move, resize and turn a drawing; Delete removes it (or a drawing begun by mistake), Enter ends a line. Undo, Clear, a list of all drawings.
+- Drawn over every map layer (maps, weather, wind, airspaces), under your trail and aircraft. Works without the Connector.
 
-### Find & favourites
+### Distance, AP Route, Cross-Fix
 
-- Find airport: "Nearby" from the point you clicked or from your aircraft (a switch beside it); from the menu it measures from your aircraft.
-- A place picked in Find place keeps its name when you save it as a favourite from the teleport window.
+- "From flight plan" takes the waypoints of the SimBrief or MSFS plan shown on the map.
+- Sync (the share button) sends the tool open in the window to your other open maps - in-game panel, EFB, browser. Their other tools stay as they are; a flying FSPM autopilot follows a synced AP route.
+
+### Over the date line
+
+- Trail, flight plan routes, measurement, AP route, Cross-Fix, drawings, favourites and your aircraft cross 180 degrees smoothly, wherever the map is panned.
+- A point added across the date line joins the previous one - no more lines round the whole world; points can be dragged on every copy of the world.
+- Lighter: only the copies of the world the view needs are drawn.
 
 ### Fixes
 
-- "Don't show again" for OpenStreetMap (de) now really holds.
-- A soft-close/open key without a modifier (e.g. M) no longer hides the panel while you type into a field.
-- API keys and the SimBrief username entered while the Connector was off now reach it - the EFB and the browser see them.
-- New validated aircraft for fuel and NAV1 - thank you for sharing them!
+- Accented letters typed into Find airport, Find place or Favourites become plain letters (Košice -> Kosice).
+- The map no longer zooms with a mouse wheel meant for a window over it (the MSFS 2024 EFB flight planner).
+- A little less work while the panel is open.
 
 ---
 
 Thank you kindly for supporting the development and future updates of this addon 💜☕
 [https://buymeacoffee.com/a5tr0.sk](https://buymeacoffee.com/a5tr0.sk)
 
-**Download:** [fspm-panel-vfrmap_modif_osm_1.12.3.zip](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases/download/v1.12.3/fspm-panel-vfrmap_modif_osm_1.12.3.zip) · [a5tr0.sk/fspm-osm](https://a5tr0.sk/fspm-osm/)
+**Download:** [fspm-panel-vfrmap_modif_osm_1.12.4.zip](https://github.com/n30a5tr0/fspm-panel-vfrmap-releases/releases/download/v1.12.4/fspm-panel-vfrmap_modif_osm_1.12.4.zip) · [a5tr0.sk/fspm-osm](https://a5tr0.sk/fspm-osm/)
 
 [Back to top](#fspmosm-vfr-map)
